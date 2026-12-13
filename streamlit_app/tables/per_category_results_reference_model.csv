@@ -1,0 +1,29 @@
+,precision,recall,f1-score,support
+Mobile Security,0.897,0.78,0.834,100
+Cloud Security,0.841,0.909,0.874,99
+AI Data Leakage & Privacy Risks,0.805,0.99,0.888,100
+Network Security,0.965,0.828,0.891,99
+DevSecOps & CI/CD Security,0.883,0.902,0.892,92
+Supply Chain Attacks,0.915,0.887,0.901,97
+AI Agents & LLM Exploits,0.917,0.889,0.903,99
+Red Team,0.88,0.946,0.912,93
+Virtualization & Container Security,0.922,0.902,0.912,92
+Operating System Exploits,0.919,0.91,0.915,100
+Physical / Hardware Attacks,0.942,0.891,0.916,110
+Malware & Threat,0.932,0.906,0.919,106
+Cryptography Attacks,0.978,0.89,0.932,100
+Web Application Security,0.883,0.99,0.933,99
+Wireless Attacks (Advanced),0.909,0.962,0.935,104
+Email & Messaging Protocol Exploits,0.923,0.96,0.941,100
+IoT / Embedded Devices,0.976,0.912,0.943,91
+Insider Threat,0.917,0.971,0.943,103
+Quantum Cryptography & Post-Quantum Threats,0.962,0.944,0.953,108
+DFIR,0.968,0.948,0.958,96
+SCADA/ICS,0.988,0.944,0.966,90
+AI/ML Security,0.97,0.97,0.97,99
+Automotive / Cyber-Physical Systems,0.98,0.97,0.975,99
+Browser Security,0.969,0.989,0.979,94
+Blue Team,0.971,0.99,0.98,101
+Satellite & Space Infrastructure Security,0.99,0.98,0.985,99
+Blockchain / Web3,0.99,0.98,0.985,100
+Zero-Day Research / Fuzzing,0.99,0.981,0.986,104

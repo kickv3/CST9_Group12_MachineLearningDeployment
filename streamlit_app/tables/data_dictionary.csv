@@ -1,0 +1,17 @@
+Column,Description,Role,Data type,Missing,Unique
+ID,Unique record number,Dropped (identifier),int64,0,14133
+Title,Short name of the attack scenario,Feature (text),str,0,13793
+Category,Security domain of the scenario,Target,str,0,64
+Attack Type,"Specific type of attack, such as SQL Injection",Feature (text),str,0,8834
+Scenario Description,Short explanation of how the attack works,Feature (text),str,0,13866
+Tools Used,Tools used to carry out the attack,Feature (text),str,14,12935
+Attack Steps,Step-by-step procedure for the attack,Feature (text),str,0,13895
+Target Type,"What is attacked, such as a system, device, or user",Feature (text),str,4,9885
+Vulnerability,Weakness that the attack takes advantage of,Feature (text),str,18,13424
+MITRE Technique,Related MITRE ATT&CK technique IDs,Feature (text),str,24,5770
+Impact,Possible damage caused by the attack,Feature (text),str,3,13187
+Detection Method,Ways to notice the attack,Feature (text),str,4,13813
+Solution,Ways to prevent or fix the problem,Feature (text),str,3,13852
+Tags,Keywords or hashtags for the record,Dropped,str,3,13817
+Source,"References used, such as OWASP",Dropped,str,160,7051
+Unnamed: 15,Unlabeled column with notes in only a few records,Dropped,str,14087,2
